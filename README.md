@@ -5,6 +5,7 @@
   <br />
   <a href="https://www.linkedin.com/in/sasanga-athuraliya">LinkedIn</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/sasanga_athuraliya">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://sasangaathuraliya.github.io/Portfolio/">Portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/sasangaathuraliya">GitHub</a>
 </p>
 
