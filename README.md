@@ -1,4 +1,9 @@
-<h1 align="center">SASANGA ATHURALIYA</h1>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
+    <img src="header-light.svg" width="800" alt="Sasanga Athuraliya, Automotive Engineer">
+  </picture>
+</h1>
 
 <p align="center">
   📧 <a href="mailto:sasangadevmin@gmail.com">sasangadevmin@gmail.com</a> &nbsp;·&nbsp; 📞 +94 718698697 &nbsp;·&nbsp; 📍 Kottawa, Colombo, Sri Lanka
@@ -47,6 +52,7 @@
 
 - Sinhala
 - English
+- Italian (Elementary)
 
 <h2>VOLUNTEER</h2>
 
@@ -64,7 +70,7 @@
 
 <h2>EDUCATION</h2>
 
-<p><b>B.Sc. (Hons) in Automotive Engineering</b> · Oct 2022 – Oct 2026<br />CINEC Campus, Malabe<br /><i>Soon to be Graduated (~292 ECTS)</i></p>
+<p><b>BSc (Hons) in Engineering in Automotive Engineering</b> · Oct 2022 – Oct 2026<br />CINEC Campus, Malabe<br /><i>Soon to be Graduated (~292 ECTS)</i></p>
 
 <p><b>G.C.E. Advanced Level Examination (2021)</b> · Jul 2019 – Feb 2022<br />Royal College, Colombo 07</p>
 
@@ -72,11 +78,13 @@
 
 <h2>WORK EXPERIENCE</h2>
 
-<p><b>President</b> · Mar 2025 – Jun 2026<br />Society of Automotive Engineering of CINEC Campus, Malabe<br />Co-founded and led the society to unite automotive undergraduates. Oversee events, industry connections and project development to promote automotive technical excellence.</p>
+<p><b>Automobile Demonstrator</b> · Nov 2026 – Present<br />CINEC Campus, Malabe<br />Support Automotive Engineering students in practical sessions and help uplift the automobile laboratory facilities, explaining vehicle systems and design concepts.</p>
 
-<p><b>Automotive Engineering Trainee – Internship</b> · Jul 2025 – Jan 2026<br />Diesel &amp; Motor Engineering PLC, Colombo<br />Gaining hands-on experience in vehicle diagnostics, engine systems and maintenance procedures at a leading automotive service provider.</p>
+<p><b>President</b> · Mar 2025 – Jun 2026<br />Society of Automotive Engineering of CINEC Campus, Malabe<br />Co-founded and led the society to unite automotive undergraduates. Oversaw events, industry connections and project development to promote automotive technical excellence.</p>
 
-<p><b>Engineering Undergraduate Representative</b> · Oct 2022 – Oct 2026<br />CINEC Campus, Malabe<br />Act as liaison between students and faculty, addressing academic concerns, organising batch events and ensuring a positive learning environment.</p>
+<p><b>Automotive Engineering Trainee – Internship</b> · Jul 2025 – Jan 2026<br />Diesel &amp; Motor Engineering PLC, Colombo<br />Gained hands-on experience in vehicle diagnostics, engine systems and maintenance procedures at Sri Lanka’s leading automotive service provider.</p>
+
+<p><b>Engineering Undergraduate Student Representative</b> · Oct 2022 – Oct 2026<br />CINEC Campus, Malabe<br />Acted as liaison between students and faculty, addressing academic concerns, organising batch events and ensuring a positive learning environment.</p>
 
 <p><b>Assistant Club Service Director</b> · Jun 2023 – May 2024<br />Rotaract Club of CINEC Campus, Malabe<br />Led service initiatives and supported club operations, helping the club win recognition and awards during the year. Focused on fellowship, engagement, and impact.</p>
 
@@ -84,7 +92,6 @@
 
 <p><b>SOLIDWORKS CAD Design Professional – CSWP</b> · Jul 2025<br />SOLIDWORKS, Dassault Systèmes</p>
 
-<p><b>SOLIDWORKS CAD Design Associate – CSWA</b> · May 2025<br />SOLIDWORKS, Dassault Systèmes</p>
 
 <p><b>Workshop Practice 1 – WP1</b> · Nov 2023<br />Ceylon German Technical Training Institute, Moratuwa</p>
 
@@ -113,9 +120,9 @@
 
 <p><b>Project Oceanus 2.0 &amp; 3.0</b> · Apr 2023 – Jun 2023<br />Rotaract Club of CINEC Campus<br />Multi-phase marine and coastal ecosystem protection initiative with the National Cleaner Production Centre (NCPC) and Ocean University, Tangalle. Beach cleanups collected 200+ kg of plastic, and custom sand-sifting sieves were donated to NCPC. Mangrove restoration and sea turtle conservation secured and protected 300+ eggs.<br />🏅 Featured in Rotary Projects Around the Globe – November 2023 Edition, Rotary International</p>
 
-<p><b>Project Numinous</b> · Jul 2023 – Jun 2024<br />Rotaract Club of CINEC Campus<br />Led a four-phase community initiative celebrating the equal rights and cultural diversity of major religions in Sri Lanka (Buddhism, Hinduism, Islam, and Christianity), promoting mutual respect, peace, and social harmony.<br />🥉 Bronze Award: Most Outstanding Club Service Initiative Fellowship (Internal), 34th Rotaract District Assembly 2023/24<br />🥈 Silver Award: Most Outstanding Club Service Initiative Fellowship (Internal), 35th Rotaract District Assembly 2024/25</p>
+<p><b>Project නියුmiனொ (Numinous)</b> · Jul 2023 – Jun 2024<br />Rotaract Club of CINEC Campus<br />Led a four-phase community initiative celebrating the equal rights and cultural diversity of major religions in Sri Lanka (Buddhism, Hinduism, Islam, and Christianity), promoting mutual respect, peace, and social harmony.<br />🥉 Bronze Award: Most Outstanding Club Service Initiative Fellowship (Internal), 34th Rotaract District Assembly 2023/24<br />🥈 Silver Award: Most Outstanding Club Service Initiative Fellowship (Internal), 35th Rotaract District Assembly 2024/25</p>
 
-<p><b>Project Randoli</b> · Jun 2024 – Aug 2024<br />Rotaract Club of CINEC Campus<br />Chaired the first phase of Project Numinous, focused on Buddhist culture during the Kandy Esala Perahera, strengthening internal fellowship and promoting awareness of Sri Lanka's religious heritage.<br />🥇 Gold Award: Most Outstanding Club Service Initiative Fellowship (Internal), 35th Rotaract District Assembly 2024/25</p>
+<p><b>Project Randoli</b> · Jun 2024 – Aug 2024<br />Rotaract Club of CINEC Campus<br />Chaired the first phase of Project නියුmiனொ (Numinous), focused on Buddhist culture during the Kandy Esala Perahera, strengthening internal fellowship and promoting awareness of Sri Lanka's religious heritage.<br />🥇 Gold Award: Most Outstanding Club Service Initiative Fellowship (Internal), 35th Rotaract District Assembly 2024/25</p>
 
 <!--
 REFERENCES: intentionally left out of the public profile (they contain other people's contact details).
